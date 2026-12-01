@@ -56,7 +56,7 @@ window.SITE = {
     } else { els.forEach(function (el) { el.classList.add('in'); }); }
 
     // Плашка «демо-сайт» (только на демо-страницах: <body data-demo>)
-    if (document.body.hasAttribute('data-demo') && !/[?&]rec/.test(location.search)) {
+    if (document.body.hasAttribute('data-demo') && !/[?&]rec/.test(location.search)) {
       var b = document.createElement('a');
       b.href = S.studio;
       b.className = 'demo-badge';
