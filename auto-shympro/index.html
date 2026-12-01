@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShymAuto Pro — СТО в Шымкенте · диагностика, ремонт, шиномонтаж</title>
+<meta name="description" content="Автосервис ShymAuto Pro в Шымкенте: компьютерная диагностика, замена масла, ремонт ходовой, шиномонтаж. Запись онлайн, гарантия на работы.">
+<meta property="og:title" content="ShymAuto Pro — автосервис в Шымкенте">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--or:#ff6a13;--bg:#0e0f11;--bg2:#17191c;--line:#2a2d31;--tx:#e9eaec;--mut:#9aa0a6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--tx);line-height:1.6}
+img{display:block;max-width:100%}
+.ru1{font-family:"Russo One",Inter,sans-serif;font-weight:400}
+.w{max-width:1160px;margin:0 auto;padding:0 20px}
+.top{background:var(--or);color:#111;font-size:13px;font-weight:600}
+.top .w{display:flex;justify-content:space-between;gap:12px;padding:8px 20px;flex-wrap:wrap}
+nav{position:sticky;top:0;z-index:40;background:rgba(14,15,17,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{font-family:"Russo One",sans-serif;font-size:22px;text-decoration:none;color:#fff}
+.logo i{font-style:normal;color:var(--or)}
+.links{display:flex;gap:24px;font-size:14px}
+.links a{color:var(--mut);text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:10px;background:var(--or);color:#111;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:15px;font-family:Inter,sans-serif}
+.btn.o{background:transparent;color:#fff;border:1px solid #3a3e43}
+.hero{position:relative;min-height:88svh;display:flex;align-items:center;background:url(img/hero.jpg) center/cover}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,15,17,.96) 0%,rgba(14,15,17,.82) 45%,rgba(14,15,17,.35) 100%)}
+.hero .w{position:relative}
+.hero h1{font-family:"Russo One",sans-serif;font-weight:400;font-size:clamp(38px,5.4vw,70px);line-height:1.05;max-width:720px}
+.hero h1 span{color:var(--or)}
+.hero p{font-size:19px;color:#c7cace;max-width:560px;margin-top:18px}
+.acts{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.usp{display:flex;gap:28px;margin-top:44px;flex-wrap:wrap}
+.usp div{border-left:3px solid var(--or);padding-left:12px}
+.usp b{display:block;font-size:22px}
+.usp span{font-size:13px;color:var(--mut)}
+section{padding:90px 0}
+h2{font-family:"Russo One",sans-serif;font-weight:400;font-size:clamp(28px,3.6vw,42px);line-height:1.1}
+h2 span{color:var(--or)}
+.sub{color:var(--mut);margin-top:10px;font-size:17px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+.s{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column}
+.s .ic{width:46px;height:46px;border-radius:12px;background:rgba(255,106,19,.12);display:grid;place-items:center;font-size:22px}
+.s b{font-size:18px;margin-top:14px}
+.s p{color:var(--mut);font-size:14px;margin:6px 0 14px;flex:1}
+.s .pr{font-weight:700;color:var(--or)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.split img{border-radius:18px;height:440px;width:100%;object-fit:cover}
+.steps{display:grid;gap:14px;margin-top:26px}
+.st{display:grid;grid-template-columns:48px 1fr;gap:14px;align-items:start}
+.st i{font-style:normal;width:48px;height:48px;border-radius:12px;background:var(--or);color:#111;display:grid;place-items:center;font-family:"Russo One",sans-serif;font-size:20px}
+.st b{display:block}
+.st span{color:var(--mut);font-size:14px}
+.tbl{margin-top:30px;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.tbl .r{display:grid;grid-template-columns:1.6fr 1fr 1fr;padding:14px 20px;border-bottom:1px solid var(--line);font-size:15px}
+.tbl .r:last-child{border:0}
+.tbl .h{background:var(--bg2);color:var(--mut);font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.tbl .r b{color:#fff;font-weight:600}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.rev{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:22px}
+.rev .stars{color:var(--or);letter-spacing:2px}
+.rev p{margin:10px 0;color:#cfd2d6}
+.rev small{color:var(--mut)}
+.book{background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:34px;display:grid;grid-template-columns:1fr 1.1fr;gap:34px}
+form{display:grid;gap:12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{font-size:13px;color:var(--mut);font-weight:500}
+input,select,textarea{width:100%;padding:13px 14px;border-radius:10px;border:1px solid #33373c;background:#0f1113;color:#fff;font:inherit;margin-top:4px}
+.contacts{display:grid;grid-template-columns:1fr 1.4fr;gap:24px;margin-top:34px}
+.cbox{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:24px;display:grid;gap:16px}
+.cbox b{display:block}
+.cbox span{color:var(--mut)}
+.map{border-radius:16px;overflow:hidden;min-height:320px;border:1px solid var(--line)}
+.map iframe{width:100%;height:100%;min-height:320px;border:0;filter:invert(.9) hue-rotate(180deg) saturate(.6)}
+footer{border-top:1px solid var(--line);padding:28px 0 90px;color:var(--mut);font-size:14px}
+footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+@media (max-width:900px){.links{display:none}.svc,.revs{grid-template-columns:1fr}.split,.book,.contacts{grid-template-columns:1fr}.split img{height:280px}.tbl .r{grid-template-columns:1.4fr 1fr;}.tbl .r span:nth-child(2){display:none}.two{grid-template-columns:1fr}.book{padding:22px}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body data-demo>
+
+<div class="top"><div class="w"><span>Шымкент · Тамерлановское шоссе</span><span>Ежедневно 08:00–20:00 · <a data-tel style="color:inherit"><span data-phone></span></a></span></div></div>
+
+<nav><div class="w">
+  <a class="logo" href="#">SHYM<i>AUTO</i> PRO</a>
+  <div class="links"><a href="#svc">Услуги</a><a href="#prices">Цены</a><a href="#how">Как работаем</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a></div>
+  <a class="btn" href="#book">Записаться</a>
+</div></nav>
+
+<header class="hero"><div class="w rv">
+  <h1>Ремонт авто в Шымкенте <span>без сюрпризов</span> в чеке</h1>
+  <p>Сначала диагностика и смета — потом ремонт. Цена согласовывается до начала работ и не меняется. Гарантия на все работы.</p>
+  <div class="acts">
+    <a class="btn" href="#book">Записаться на диагностику</a>
+    <a class="btn o" data-wa="Здравствуйте! Хочу узнать стоимость ремонта">Спросить цену в WhatsApp</a>
+  </div>
+  <div class="usp">
+    <div><b>8 постов</b><span>без долгих очередей</span></div>
+    <div><b>6 месяцев</b><span>гарантия на работы</span></div>
+    <div><b>от 30 минут</b><span>замена масла</span></div>
+  </div>
+</div></header>
+
+<section id="svc">
+  <div class="w rv">
+    <h2>Что мы <span>делаем</span></h2>
+    <p class="sub">Легковые авто и кроссоверы: Toyota, Hyundai, Kia, Chevrolet, Lada, Lexus и другие.</p>
+    <div class="svc">
+      <div class="s"><div class="ic">💻</div><b>Компьютерная диагностика</b><p>Считываем ошибки, проверяем датчики и электронику, объясняем простыми словами.</p><span class="pr">от 5 000 ₸</span></div>
+      <div class="s"><div class="ic">🛢️</div><b>Замена масла и фильтров</b><p>Масло ваше или наше. Заменим за 30 минут, пока вы пьёте кофе в зоне ожидания.</p><span class="pr">от 3 000 ₸</span></div>
+      <div class="s"><div class="ic">🔧</div><b>Ремонт ходовой</b><p>Стук, скрип, увод в сторону — найдём причину и устраним. Запчасти в наличии.</p><span class="pr">от 8 000 ₸</span></div>
+      <div class="s"><div class="ic">🛞</div><b>Шиномонтаж</b><p>Сезонная переобувка, балансировка, ремонт проколов. Хранение шин.</p><span class="pr">от 8 000 ₸ / комплект</span></div>
+      <div class="s"><div class="ic">❄️</div><b>Кондиционер</b><p>Заправка, поиск утечек, чистка. Перед летом в Шымкенте — то, что нужно.</p><span class="pr">от 10 000 ₸</span></div>
+      <div class="s"><div class="ic">⚙️</div><b>Двигатель и КПП</b><p>От замены ремня ГРМ до капитального ремонта. Даём смету до начала работ.</p><span class="pr">по смете</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="how" style="background:#121316">
+  <div class="w split rv">
+    <img src="img/engine.jpg" alt="Мастер осматривает двигатель" loading="lazy">
+    <div>
+      <h2>Как мы <span>работаем</span></h2>
+      <div class="steps">
+        <div class="st"><i>1</i><div><b>Запись онлайн или звонок</b><span>Выбираете удобное время — без ожидания в очереди.</span></div></div>
+        <div class="st"><i>2</i><div><b>Диагностика при вас</b><span>Показываем неисправность, фото и видео отправим в WhatsApp.</span></div></div>
+        <div class="st"><i>3</i><div><b>Смета до начала работ</b><span>Цена фиксируется. Без вашего согласия ничего не делаем.</span></div></div>
+        <div class="st"><i>4</i><div><b>Ремонт и гарантия</b><span>Отдаём старые запчасти и гарантийный талон на 6 месяцев.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="prices">
+  <div class="w rv">
+    <h2>Популярные <span>цены</span></h2>
+    <p class="sub">Стоимость работ без учёта запчастей. Оплата: наличные, Kaspi QR, Kaspi Red.</p>
+    <div class="tbl">
+      <div class="r h"><span>Работа</span><span>Время</span><span>Цена</span></div>
+      <div class="r"><span>Замена моторного масла</span><span>30 мин</span><b>3 000 ₸</b></div>
+      <div class="r"><span>Компьютерная диагностика</span><span>40 мин</span><b>5 000 ₸</b></div>
+      <div class="r"><span>Замена передних колодок</span><span>1 час</span><b>6 000 ₸</b></div>
+      <div class="r"><span>Развал-схождение</span><span>1 час</span><b>9 000 ₸</b></div>
+      <div class="r"><span>Шиномонтаж R15–R17, комплект</span><span>40 мин</span><b>8 000 ₸</b></div>
+      <div class="r"><span>Заправка кондиционера</span><span>1 час</span><b>10 000 ₸</b></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="w split rv">
+    <div>
+      <h2>Шиномонтаж <span>без очереди</span></h2>
+      <p class="sub">В сезон переобувки записывайтесь заранее — приезжаете к своему времени и уезжаете через 40 минут. Можно оставить шины на хранение до следующего сезона.</p>
+      <a class="btn" href="#book" style="margin-top:24px">Записаться на шиномонтаж</a>
+    </div>
+    <img src="img/wheel.jpg" alt="Замена колеса" loading="lazy">
+  </div>
+</section>
+
+<section id="reviews" style="background:#121316">
+  <div class="w rv">
+    <h2>Отзывы <span>клиентов</span></h2>
+    <div class="revs">
+      <div class="rev"><span class="stars">★★★★★</span><p>Приехал со стуком в подвеске. Показали изношенную стойку, назвали цену — ровно столько и заплатил. Старую деталь отдали.</p><small>Ербол, Toyota Camry</small></div>
+      <div class="rev"><span class="stars">★★★★★</span><p>Записалась через сайт на замену масла, через 30 минут уже уехала. Удобная зона ожидания, есть Wi-Fi.</p><small>Айжан, Hyundai Tucson</small></div>
+      <div class="rev"><span class="stars">★★★★★</span><p>Перед поездкой в Алматы сделали полную диагностику и кондиционер. Объяснили всё по-человечески, без навязывания лишнего.</p><small>Руслан, Kia K5</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="book">
+  <div class="w rv">
+    <div class="book">
+      <div>
+        <h2>Запишитесь <span>онлайн</span></h2>
+        <p class="sub">Заполните форму — мастер-приёмщик ответит в WhatsApp и подтвердит время.</p>
+        <img src="img/mech.jpg" alt="Мастер в сервисе" loading="lazy" style="border-radius:16px;margin-top:24px;height:220px;width:100%;object-fit:cover">
+      </div>
+      <form id="af">
+        <div class="two">
+          <label>Ваше имя<input id="an" required></label>
+          <label>Марка и модель<input id="ac" required placeholder="Например: Toyota Camry 70"></label>
+        </div>
+        <div class="two">
+          <label>Год выпуска<input id="ay" inputmode="numeric" placeholder="2018"></label>
+          <label>Услуга<select id="as"><option>Диагностика</option><option>Замена масла</option><option>Ремонт ходовой</option><option>Шиномонтаж</option><option>Кондиционер</option><option>Другое</option></select></label>
+        </div>
+        <label>Что беспокоит?<textarea id="ad" rows="3" placeholder="Опишите проблему: стук, ошибка на панели, вибрация..."></textarea></label>
+        <label>Желаемая дата<input id="at" type="date" required></label>
+        <button class="btn" type="submit" style="padding:16px">Отправить заявку</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="contacts" style="padding-top:0">
+  <div class="w rv">
+    <h2>Как <span>добраться</span></h2>
+    <div class="contacts">
+      <div class="cbox">
+        <div><b>Адрес</b><span>г. Шымкент, Тамерлановское шоссе, въезд с правой стороны</span></div>
+        <div><b>Режим работы</b><span>Ежедневно 08:00–20:00</span></div>
+        <div><b>Телефон / WhatsApp</b><a data-tel style="color:#fff"><span data-phone></span></a></div>
+        <a class="btn" data-wa="Здравствуйте! Подскажите, как к вам проехать?">Написать в WhatsApp</a>
+      </div>
+      <div class="map"><iframe loading="lazy" title="Карта" src="https://www.google.com/maps?q=%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82%2C%20%D0%A2%D0%B0%D0%BC%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B5%20%D1%88%D0%BE%D1%81%D1%81%D0%B5&z=13&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="w"><span>© 2026 ShymAuto Pro · автосервис в Шымкенте</span><span>Kaspi QR · Kaspi Red · наличные</span></div></footer>
+
+<script src="../assets/demo.js"></script>
+<script>
+var at=document.getElementById('at'); at.min=new Date().toISOString().slice(0,10); at.value=at.min;
+document.getElementById('af').onsubmit=function(e){e.preventDefault();
+  var g=function(id){return document.getElementById(id).value.trim()};
+  var msg='Здравствуйте! Заявка с сайта ShymAuto Pro.\nИмя: '+g('an')+'\nАвто: '+g('ac')+(g('ay')?' ('+g('ay')+')':'')+'\nУслуга: '+g('as')+(g('ad')?'\nПроблема: '+g('ad'):'')+'\nДата: '+g('at').split('-').reverse().join('.');
+  window.open(waLink(msg),'_blank');
+};
+</script>
+</body>
+</html>

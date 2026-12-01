@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aisel Beauty Studio — салон красоты в Шымкенте · маникюр, волосы, брови</title>
+<meta name="description" content="Салон красоты Aisel в Шымкенте: маникюр, педикюр, окрашивание, стрижки, брови и ресницы. Онлайн-запись через WhatsApp.">
+<meta property="og:title" content="Aisel Beauty Studio — Шымкент">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--rose:#e8b4b0;--rose2:#f7e6e3;--deep:#b5615b;--ink:#191516;--mut:#6f6466;--bg:#fffaf8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+img{display:block;max-width:100%}
+a{color:inherit}
+.un{font-family:Unbounded,Inter,sans-serif}
+.w{max-width:1140px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:40;background:rgba(255,250,248,.9);backdrop-filter:blur(10px);border-bottom:1px solid #f0e2df}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:Unbounded,sans-serif;font-weight:600;font-size:20px;text-decoration:none;letter-spacing:.02em}
+.logo small{display:block;font:500 10px Inter,sans-serif;letter-spacing:.3em;color:var(--deep);margin-top:-2px}
+.links{display:flex;gap:26px;font-size:14px}
+.links a{text-decoration:none;color:var(--mut)}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;font-size:14px;border:0;cursor:pointer;font-family:Inter,sans-serif}
+.btn.r{background:var(--deep)}
+.btn.g{background:#25d366}
+.hero{padding:56px 0 80px}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.tag{display:inline-block;background:var(--rose2);color:var(--deep);font-weight:600;font-size:13px;padding:6px 14px;border-radius:999px}
+h1{font-family:Unbounded,sans-serif;font-weight:600;font-size:clamp(34px,4.6vw,58px);line-height:1.08;margin:18px 0}
+h1 span{color:var(--deep)}
+.hero p{font-size:18px;color:var(--mut);max-width:500px}
+.hero .acts{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.stats{display:flex;gap:32px;margin-top:38px}
+.stats b{font-family:Unbounded,sans-serif;font-size:26px;display:block}
+.stats span{font-size:13px;color:var(--mut)}
+.hero .ph{position:relative}
+.hero .ph img{border-radius:28px;height:540px;width:100%;object-fit:cover}
+.hero .float{position:absolute;left:-26px;bottom:34px;background:#fff;border-radius:18px;padding:14px 18px;box-shadow:0 12px 34px rgba(80,40,40,.14);display:flex;gap:12px;align-items:center}
+.hero .float b{font-size:20px}
+.stars{color:#f2a93b;letter-spacing:2px}
+section{padding:90px 0}
+h2{font-family:Unbounded,sans-serif;font-weight:600;font-size:clamp(28px,3.4vw,40px);line-height:1.15}
+.sub{color:var(--mut);margin-top:10px;font-size:17px}
+.tabs{display:flex;gap:8px;margin-top:30px;flex-wrap:wrap}
+.tabs button{border:1px solid #ead8d5;background:#fff;padding:10px 18px;border-radius:999px;font:500 14px Inter,sans-serif;cursor:pointer;color:var(--mut)}
+.tabs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.price{margin-top:22px;background:#fff;border-radius:24px;padding:8px 26px;border:1px solid #f0e2df}
+.price .row{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px dashed #ecdcd9}
+.price .row:last-child{border:0}
+.price .row span{color:var(--mut);font-size:14px;display:block}
+.price .row b{white-space:nowrap;font-size:17px}
+.pane{display:none}.pane.on{display:block}
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px}
+.m{background:#fff;border-radius:22px;padding:24px;border:1px solid #f0e2df}
+.av{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-family:Unbounded,sans-serif;font-size:22px;color:#fff}
+.m b{display:block;margin-top:14px;font-size:17px}
+.m span{font-size:14px;color:var(--mut)}
+.m small{display:block;margin-top:10px;font-size:13px;color:var(--deep);font-weight:600}
+.works{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:240px 240px;gap:12px;margin-top:34px}
+.works img{width:100%;height:100%;object-fit:cover;border-radius:22px}
+.works img:first-child{grid-row:span 2}
+.promo{background:var(--ink);color:#fff;border-radius:30px;padding:46px;display:grid;grid-template-columns:1.3fr 1fr;gap:30px;align-items:center}
+.promo h2{color:#fff}
+.promo .big{font-family:Unbounded,sans-serif;font-size:72px;color:var(--rose);line-height:1}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.rev{background:#fff;border-radius:22px;padding:24px;border:1px solid #f0e2df}
+.rev p{margin:12px 0;color:#3e3536}
+.rev b{font-size:14px}
+.rev span{font-size:13px;color:var(--mut)}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.book form{background:#fff;border-radius:26px;padding:30px;border:1px solid #f0e2df;display:grid;gap:14px}
+label{font-size:13px;font-weight:500;color:var(--mut)}
+input,select{width:100%;padding:13px 14px;border:1px solid #e6d6d3;border-radius:12px;font:inherit;background:var(--bg);margin-top:4px}
+.info{display:grid;gap:18px;margin-top:26px}
+.info div{display:flex;gap:14px}
+.info .i{width:42px;height:42px;border-radius:12px;background:var(--rose2);display:grid;place-items:center;flex:none}
+.info b{display:block}
+.info span{color:var(--mut);font-size:15px}
+.map{margin-top:26px;border-radius:22px;overflow:hidden;height:260px;border:1px solid #f0e2df}
+.map iframe{width:100%;height:100%;border:0}
+footer{border-top:1px solid #f0e2df;padding:30px 0 90px;font-size:14px;color:var(--mut)}
+footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+@media (max-width:900px){.links{display:none}.hero .w,.book,.promo{grid-template-columns:1fr}.hero .ph img{height:380px}.hero .float{left:12px}.team{grid-template-columns:1fr 1fr}.revs{grid-template-columns:1fr}.works{grid-template-columns:1fr 1fr;grid-template-rows:200px 160px 160px}.works img:first-child{grid-column:span 2;grid-row:auto}.promo{padding:30px}.promo .big{font-size:56px}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body data-demo>
+
+<nav><div class="w">
+  <a class="logo" href="#">AISEL<small>BEAUTY STUDIO</small></a>
+  <div class="links"><a href="#prices">Услуги и цены</a><a href="#team">Мастера</a><a href="#works">Работы</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a></div>
+  <a class="btn r" href="#book">Записаться</a>
+</div></nav>
+
+<header class="hero"><div class="w">
+  <div class="rv">
+    <span class="tag">Шымкент · мкр. Нурсат</span>
+    <h1>Красота без очередей и <span>спешки</span></h1>
+    <p>Маникюр, окрашивание, стрижки, брови и ресницы в одном месте. Стерильные инструменты, премиальные материалы и мастера, к которым возвращаются.</p>
+    <div class="acts">
+      <a class="btn r" href="#book">Записаться онлайн</a>
+      <a class="btn g" data-wa="Здравствуйте! Хочу записаться в Aisel">WhatsApp</a>
+    </div>
+    <div class="stats">
+      <div><b>4,9</b><span>средняя оценка гостей</span></div>
+      <div><b>6 лет</b><span>работаем в Шымкенте</span></div>
+      <div><b>12 000+</b><span>довольных гостей</span></div>
+    </div>
+  </div>
+  <div class="ph rv">
+    <img src="img/hero.jpg" alt="Интерьер салона Aisel">
+    <div class="float"><span class="stars">★★★★★</span><div><b>380+</b><div style="font-size:13px;color:var(--mut)">отзывов гостей</div></div></div>
+  </div>
+</div></header>
+
+<section id="prices" style="background:#fff">
+  <div class="w rv">
+    <h2>Услуги и цены</h2>
+    <p class="sub">Цены указаны в тенге. Точная стоимость — после консультации мастера.</p>
+    <div class="tabs" role="tablist">
+      <button class="on" data-t="p1">Маникюр и педикюр</button>
+      <button data-t="p2">Волосы</button>
+      <button data-t="p3">Брови и ресницы</button>
+    </div>
+    <div class="price">
+      <div class="pane on" id="p1">
+        <div class="row"><div>Маникюр + покрытие гель-лак<span>Снятие, обработка, выравнивание</span></div><b>7 000 ₸</b></div>
+        <div class="row"><div>Наращивание ногтей<span>Любая длина и форма</span></div><b>от 12 000 ₸</b></div>
+        <div class="row"><div>Педикюр с покрытием<span>Аппаратный педикюр</span></div><b>9 000 ₸</b></div>
+        <div class="row"><div>Дизайн<span>Френч, втирка, рисунок</span></div><b>от 1 000 ₸</b></div>
+      </div>
+      <div class="pane" id="p2">
+        <div class="row"><div>Женская стрижка<span>Мытьё, укладка включены</span></div><b>от 6 000 ₸</b></div>
+        <div class="row"><div>Окрашивание в один тон<span>Средняя длина</span></div><b>от 18 000 ₸</b></div>
+        <div class="row"><div>Airtouch / балаяж<span>Сложное окрашивание</span></div><b>от 45 000 ₸</b></div>
+        <div class="row"><div>Укладка на той<span>Локоны, собранные причёски</span></div><b>от 10 000 ₸</b></div>
+      </div>
+      <div class="pane" id="p3">
+        <div class="row"><div>Архитектура бровей<span>Коррекция + окрашивание</span></div><b>5 000 ₸</b></div>
+        <div class="row"><div>Ламинирование бровей</div><b>8 000 ₸</b></div>
+        <div class="row"><div>Наращивание ресниц, классика</div><b>10 000 ₸</b></div>
+        <div class="row"><div>Ламинирование ресниц</div><b>9 000 ₸</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="team">
+  <div class="w rv">
+    <h2>Наши мастера</h2>
+    <p class="sub">Каждый мастер — с опытом от 4 лет и регулярным обучением.</p>
+    <div class="team">
+      <div class="m"><div class="av" style="background:#b5615b">А</div><b>Айсель</b><span>Основательница, колорист</span><small>Опыт 11 лет</small></div>
+      <div class="m"><div class="av" style="background:#c98f6b">Д</div><b>Динара</b><span>Мастер маникюра</span><small>Опыт 7 лет</small></div>
+      <div class="m"><div class="av" style="background:#8c6f8f">М</div><b>Мадина</b><span>Стилист-парикмахер</span><small>Опыт 6 лет</small></div>
+      <div class="m"><div class="av" style="background:#6b8f85">Ж</div><b>Жанель</b><span>Бровист, лешмейкер</span><small>Опыт 4 года</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="works" style="padding-top:0">
+  <div class="w rv">
+    <h2>Наши работы</h2>
+    <div class="works">
+      <img src="img/hair.jpg" alt="Окрашивание волос" loading="lazy">
+      <img src="img/glitter.jpg" alt="Маникюр с блёстками" loading="lazy">
+      <img src="img/nails.jpg" alt="Маникюр" loading="lazy">
+      <img src="img/desk.jpg" alt="Ресепшн салона" loading="lazy" style="grid-column:span 2">
+    </div>
+    <p style="margin-top:16px;color:var(--mut)">Больше работ — в нашем Instagram <a href="#" style="color:var(--deep);font-weight:600">@aisel.beauty.shym</a></p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="w rv">
+    <div class="promo">
+      <div>
+        <h2>Первое посещение — со скидкой</h2>
+        <p style="color:#cbbdbb;margin-top:12px">Скажите администратору «Я с сайта» и получите скидку на любую услугу. Акция действует для новых гостей.</p>
+        <a class="btn r" href="#book" style="margin-top:22px">Записаться со скидкой</a>
+      </div>
+      <div class="big">−15%</div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" style="background:#fff">
+  <div class="w rv">
+    <h2>Отзывы гостей</h2>
+    <div class="revs">
+      <div class="rev"><span class="stars">★★★★★</span><p>Делала маникюр у Динары — держится уже третью неделю, ни одного скола. Очень чисто, инструменты из крафт-пакета при мне.</p><b>Камила</b><br><span>гость салона</span></div>
+      <div class="rev"><span class="stars">★★★★★</span><p>Айсель сделала мне балаяж к свадьбе сестры. Цвет получился именно такой, как я показывала на фото. Спасибо!</p><b>Асель</b><br><span>гость салона</span></div>
+      <div class="rev"><span class="stars">★★★★★</span><p>Записываюсь через WhatsApp за минуту, приходишь — тебя сразу берут, без ожидания. Брови у Жанель — лучшие в Шымкенте.</p><b>Томирис</b><br><span>гость салона</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="book">
+  <div class="w book rv">
+    <div id="contacts">
+      <h2>Запись и контакты</h2>
+      <p class="sub">Выберите услугу и время — заявка сразу придёт администратору в WhatsApp.</p>
+      <div class="info">
+        <div><span class="i">📍</span><p><b>Адрес</b><span>г. Шымкент, мкр. Нурсат, 1 этаж ЖК (вход со двора)</span></p></div>
+        <div><span class="i">🕘</span><p><b>Режим работы</b><span>Ежедневно 09:00–21:00</span></p></div>
+        <div><span class="i">📞</span><p><b>Телефон</b><a data-tel style="text-decoration:none"><span data-phone></span></a></p></div>
+      </div>
+      <div class="map"><iframe loading="lazy" title="Карта" src="https://www.google.com/maps?q=%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82%2C%20%D0%BC%D0%BA%D1%80%20%D0%9D%D1%83%D1%80%D1%81%D0%B0%D1%82&z=14&output=embed"></iframe></div>
+    </div>
+    <form id="bf">
+      <h3 class="un" style="font-weight:600;font-size:22px">Онлайн-запись</h3>
+      <label>Ваше имя<input id="bn" required placeholder="Как к вам обращаться"></label>
+      <label>Услуга<select id="bs"><option>Маникюр + гель-лак</option><option>Педикюр</option><option>Стрижка</option><option>Окрашивание</option><option>Брови</option><option>Ресницы</option><option>Укладка на той</option></select></label>
+      <label>Мастер<select id="bm"><option>Любой свободный</option><option>Айсель</option><option>Динара</option><option>Мадина</option><option>Жанель</option></select></label>
+      <label>Желаемая дата<input id="bd" type="date" required></label>
+      <label>Удобное время<select id="bt"><option>09:00–12:00</option><option selected>12:00–15:00</option><option>15:00–18:00</option><option>18:00–21:00</option></select></label>
+      <button class="btn r" type="submit" style="justify-content:center;padding:15px">Отправить заявку в WhatsApp</button>
+      <p style="font-size:12px;color:var(--mut);text-align:center">Администратор подтвердит время в течение 15 минут</p>
+    </form>
+  </div>
+</section>
+
+<footer><div class="w">
+  <span>© 2026 Aisel Beauty Studio · Шымкент</span>
+  <span>Instagram · 2GIS · WhatsApp</span>
+</div></footer>
+
+<a class="fab" data-wa="Здравствуйте! Хочу записаться в Aisel" aria-label="WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
+
+<script src="../assets/demo.js"></script>
+<script>
+document.querySelectorAll('.tabs button').forEach(function(b){b.onclick=function(){
+  document.querySelectorAll('.tabs button').forEach(function(x){x.classList.toggle('on',x===b)});
+  document.querySelectorAll('.pane').forEach(function(p){p.classList.toggle('on',p.id===b.dataset.t)});
+}});
+var d=document.getElementById('bd'); var t=new Date(); t.setDate(t.getDate()+1); d.min=new Date().toISOString().slice(0,10); d.value=t.toISOString().slice(0,10);
+document.getElementById('bf').onsubmit=function(e){e.preventDefault();
+  var g=function(id){return document.getElementById(id).value};
+  var msg='Здравствуйте! Хочу записаться в Aisel.\nИмя: '+g('bn')+'\nУслуга: '+g('bs')+'\nМастер: '+g('bm')+'\nДата: '+g('bd').split('-').reverse().join('.')+'\nВремя: '+g('bt');
+  window.open(waLink(msg),'_blank');
+};
+</script>
+</body>
+</html>

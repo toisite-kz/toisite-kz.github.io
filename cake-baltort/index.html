@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Бал Торт — торты на заказ в Шымкенте · той, день рождения, бенто</title>
+<meta name="description" content="Торты на заказ в Шымкенте: тойские и свадебные торты, детские, бенто-торты и десерты. Доставка по городу. Рассчитайте вес и цену онлайн.">
+<meta property="og:title" content="Бал Торт — торты на заказ, Шымкент">
+<meta property="og:image" content="img/toi.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ch:#4a2c20;--ch2:#7b4a35;--cr:#fbf3e8;--pk:#e9a9a0;--ink:#2e1f19;--mut:#80685d}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Raleway,system-ui,sans-serif;color:var(--ink);background:var(--cr);line-height:1.6}
+img{display:block;max-width:100%}
+.pr{font-family:Prata,Georgia,serif;font-weight:400}
+.w{max-width:1140px;margin:0 auto;padding:0 20px}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:76px}
+.logo{font-family:Prata,serif;font-size:26px;text-decoration:none;color:var(--ch)}
+.logo span{color:var(--pk)}
+.links{display:flex;gap:26px;font-weight:500;font-size:15px}
+.links a{text-decoration:none;color:var(--mut)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;background:var(--ch);color:#fff;text-decoration:none;font:600 15px Raleway,sans-serif;border:0;cursor:pointer}
+.btn.p{background:var(--pk);color:var(--ch)}
+.btn.g{background:#25d366}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;padding-top:20px;padding-bottom:70px}
+.hero h1{font-family:Prata,serif;font-weight:400;font-size:clamp(40px,5.4vw,68px);line-height:1.08;color:var(--ch)}
+.hero h1 em{font-style:normal;color:var(--pk)}
+.hero p{font-size:18px;color:var(--mut);margin-top:18px;max-width:480px}
+.acts{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.hero .ph{position:relative}
+.hero .ph img{width:100%;height:560px;object-fit:cover;border-radius:300px 300px 28px 28px}
+.sticker{position:absolute;left:-18px;top:60px;background:#fff;border-radius:50%;width:132px;height:132px;display:grid;place-items:center;text-align:center;box-shadow:0 10px 30px rgba(74,44,32,.15);font-weight:700;font-size:14px;color:var(--ch);transform:rotate(-8deg)}
+.sticker b{font-family:Prata,serif;font-size:30px;font-weight:400;display:block;color:var(--pk)}
+section{padding:90px 0}
+h2{font-family:Prata,serif;font-weight:400;font-size:clamp(30px,3.8vw,44px);line-height:1.15;color:var(--ch)}
+.sub{color:var(--mut);margin-top:10px;font-size:17px}
+.cat{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:36px}
+.c{background:#fff;border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+.c img{height:190px;width:100%;object-fit:cover}
+.c div{padding:20px;flex:1;display:flex;flex-direction:column}
+.c b{font-size:18px}
+.c p{color:var(--mut);font-size:14px;margin:6px 0 14px;flex:1}
+.c .price{font-weight:700;color:var(--ch2)}
+.calc{background:var(--ch);color:#f6e8dc;border-radius:32px;padding:46px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.calc h2{color:#fff}
+.calc label{display:block;font-weight:600;margin-top:22px;font-size:15px}
+.calc input[type=range]{width:100%;margin-top:12px;accent-color:var(--pk)}
+.calc .opts{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.calc .opts button{border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;border-radius:999px;padding:9px 16px;font:600 14px Raleway,sans-serif;cursor:pointer}
+.calc .opts button.on{background:var(--pk);color:var(--ch);border-color:var(--pk)}
+.res{background:#fff;color:var(--ink);border-radius:24px;padding:30px;text-align:center}
+.res .big{font-family:Prata,serif;font-size:56px;color:var(--ch);line-height:1.1}
+.res small{color:var(--mut)}
+.res .row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px dashed #eadbd0;text-align:left}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:36px}
+.s{text-align:center;padding:10px}
+.s i{font-style:normal;display:grid;place-items:center;width:64px;height:64px;margin:0 auto;border-radius:50%;background:#fff;font-family:Prata,serif;font-size:26px;color:var(--pk);box-shadow:0 6px 18px rgba(74,44,32,.08)}
+.s b{display:block;margin-top:14px}
+.s span{font-size:14px;color:var(--mut)}
+.mosaic{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:34px}
+.mosaic img{width:100%;height:260px;object-fit:cover;border-radius:22px}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.rev{background:#fff;border-radius:24px;padding:26px}
+.rev p{font-family:Prata,serif;font-size:18px;line-height:1.55;color:var(--ch)}
+.rev small{display:block;margin-top:14px;color:var(--mut);font-weight:600}
+.cont{display:grid;grid-template-columns:1fr 1.2fr;gap:30px;align-items:stretch}
+.box{background:#fff;border-radius:24px;padding:30px;display:grid;gap:16px}
+.box b{display:block}
+.box span{color:var(--mut)}
+.map{border-radius:24px;overflow:hidden;min-height:340px}
+.map iframe{width:100%;height:100%;min-height:340px;border:0}
+footer{padding:30px 0 90px;color:var(--mut);font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid #eadbd0;padding-top:24px}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+@media (max-width:920px){.links{display:none}.hero .w,.calc,.cont{grid-template-columns:1fr}.hero .ph img{height:400px}.sticker{left:8px;top:16px;width:110px;height:110px}.cat{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.revs{grid-template-columns:1fr}.mosaic{grid-template-columns:1fr 1fr}.mosaic img{height:180px}.calc{padding:26px}}
+@media (max-width:520px){.cat{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body data-demo>
+
+<nav><div class="w">
+  <a class="logo" href="#">Бал <span>Торт</span></a>
+  <div class="links"><a href="#cat">Каталог</a><a href="#calc">Рассчитать торт</a><a href="#how">Как заказать</a><a href="#contacts">Доставка</a></div>
+  <a class="btn" href="#calc">Заказать</a>
+</div></nav>
+
+<header class="hero"><div class="w">
+  <div class="rv">
+    <h1>Торты, которые <em>съедают</em> до последней крошки</h1>
+    <p>Домашняя кондитерская в Шымкенте. Тойские и свадебные торты, детские, бенто и десерты — только натуральные сливки, бельгийский шоколад и свежие ягоды.</p>
+    <div class="acts">
+      <a class="btn" href="#calc">Рассчитать торт</a>
+      <a class="btn g" data-wa="Здравствуйте! Хочу заказать торт">Заказать в WhatsApp</a>
+    </div>
+  </div>
+  <div class="ph rv">
+    <img src="img/toi.jpg" alt="Тойский торт в зале">
+    <div class="sticker"><div><b>3000+</b>тортов<br>для шымкентцев</div></div>
+  </div>
+</div></header>
+
+<section id="cat" style="background:#fff8f0">
+  <div class="w rv">
+    <h2>Что мы печём</h2>
+    <p class="sub">Цены за 1 кг. Декор, надписи и фигурки — по согласованию.</p>
+    <div class="cat">
+      <div class="c"><img src="img/toi.jpg" alt="Тойский торт" loading="lazy"><div><b>Тойские и свадебные</b><p>Многоярусные торты на той, ұзату и юбилей. Живые цветы, золото, надписи на казахском.</p><span class="price">от 9 500 ₸/кг</span></div></div>
+      <div class="c"><img src="img/hero.jpg" alt="Шоколадный торт" loading="lazy"><div><b>На день рождения</b><p>Шоколадные, ягодные, медовые. Свечи и цифры — в подарок.</p><span class="price">от 8 000 ₸/кг</span></div></div>
+      <div class="c"><img src="img/slices.jpg" alt="Бенто-торты" loading="lazy"><div><b>Бенто-торты</b><p>Маленький торт на 2–4 человек с надписью. Готовим за 1 день.</p><span class="price">6 500 ₸/шт</span></div></div>
+      <div class="c"><img src="img/pastries.jpg" alt="Десерты" loading="lazy"><div><b>Десерты и капкейки</b><p>Для кенди-бара на той, в офис и на праздник в саду.</p><span class="price">от 900 ₸/шт</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="calc">
+  <div class="w rv">
+    <div class="calc">
+      <div>
+        <h2>Рассчитайте торт за 10 секунд</h2>
+        <p style="margin-top:10px;color:#d7c0b2">Укажите количество гостей — мы подскажем вес и примерную стоимость.</p>
+        <label>Гостей: <span id="gv">40</span></label>
+        <input id="guests" type="range" min="4" max="300" step="2" value="40">
+        <label>Повод</label>
+        <div class="opts" id="kind">
+          <button data-p="9500" data-n="Той / свадьба" class="on">Той / свадьба</button>
+          <button data-p="8000" data-n="День рождения">День рождения</button>
+          <button data-p="8500" data-n="Юбилей">Юбилей</button>
+        </div>
+        <label>Начинка</label>
+        <div class="opts" id="fill">
+          <button class="on" data-n="Красный бархат">Красный бархат</button>
+          <button data-n="Медовик">Медовик</button>
+          <button data-n="Шоколад-вишня">Шоколад-вишня</button>
+          <button data-n="Сникерс">Сникерс</button>
+        </div>
+      </div>
+      <div class="res">
+        <small>Примерная стоимость</small>
+        <div class="big" id="sum">0 ₸</div>
+        <div style="margin:18px 0">
+          <div class="row"><span>Вес торта</span><b id="kg">0 кг</b></div>
+          <div class="row"><span>Ярусов</span><b id="tier">1</b></div>
+          <div class="row"><span>Доставка по Шымкенту</span><b>бесплатно от 5 кг</b></div>
+        </div>
+        <a class="btn" id="order" style="width:100%">Заказать этот торт</a>
+        <p style="font-size:12px;color:var(--mut);margin-top:10px">Расчёт примерный: ~120 г на гостя. Точную цену скажем после выбора декора.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how" style="padding-top:0">
+  <div class="w rv">
+    <h2>Как заказать</h2>
+    <div class="steps">
+      <div class="s"><i>1</i><b>Напишите нам</b><span>Повод, дата, количество гостей</span></div>
+      <div class="s"><i>2</i><b>Выберите дизайн</b><span>Пришлём эскиз и варианты начинок</span></div>
+      <div class="s"><i>3</i><b>Предоплата 30%</b><span>Через Kaspi — бронируем дату</span></div>
+      <div class="s"><i>4</i><b>Доставка</b><span>Привезём в тойхану точно ко времени</span></div>
+    </div>
+    <div class="mosaic">
+      <img src="img/spread.jpg" alt="Десерты к кофе" loading="lazy">
+      <img src="img/slices.jpg" alt="Куски тортов" loading="lazy">
+      <img src="img/pastries.jpg" alt="Пирожные на витрине" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff8f0">
+  <div class="w rv">
+    <h2>Нам пишут</h2>
+    <div class="revs">
+      <div class="rev"><p>«Торт на ұзату дочери был точь-в-точь как на эскизе. Гости спрашивали, где заказывали — дала ваш номер всем.»</p><small>Гульнара</small></div>
+      <div class="rev"><p>«Бенто на день рождения мужа — заказала утром, вечером уже был у нас. Очень вкусный медовик!»</p><small>Акмарал</small></div>
+      <div class="rev"><p>«Брали капкейки на кенди-бар в садик. Дети в восторге, привезли аккуратно, ни один не помялся.»</p><small>Салтанат</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="contacts">
+  <div class="w rv">
+    <h2>Доставка и контакты</h2>
+    <div class="cont" style="margin-top:30px">
+      <div class="box">
+        <div><b>Самовывоз</b><span>г. Шымкент, мкр. Самал, ул. Желтоксан</span></div>
+        <div><b>Доставка</b><span>По всему Шымкенту и пригороду. Бесплатно — от 5 кг.</span></div>
+        <div><b>Приём заказов</b><span>Ежедневно 09:00–21:00. Тойские торты — за 5–7 дней.</span></div>
+        <div><b>Телефон</b><a data-tel style="color:var(--ch);font-weight:700;text-decoration:none"><span data-phone></span></a></div>
+        <a class="btn g" data-wa="Здравствуйте! Хочу заказать торт">Написать в WhatsApp</a>
+      </div>
+      <div class="map"><iframe loading="lazy" title="Карта" src="https://www.google.com/maps?q=%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82%2C%20%D0%BC%D0%BA%D1%80%20%D0%A1%D0%B0%D0%BC%D0%B0%D0%BB&z=14&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="w"><span>© 2026 Бал Торт · кондитерская в Шымкенте</span><span>Kaspi QR · Kaspi Red · наличные</span></div></footer>
+
+<script src="../assets/demo.js"></script>
+<script>
+(function(){
+  var g=document.getElementById('guests'), kind='Той / свадьба', price=9500, fill='Красный бархат';
+  function pick(id,cb){document.querySelectorAll('#'+id+' button').forEach(function(b){b.onclick=function(){
+    document.querySelectorAll('#'+id+' button').forEach(function(x){x.classList.toggle('on',x===b)}); cb(b); calc();}});}
+  pick('kind',function(b){kind=b.dataset.n;price=+b.dataset.p});
+  pick('fill',function(b){fill=b.dataset.n});
+  function fmt(n){return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g,' ')}
+  function calc(){
+    var n=+g.value, kg=Math.max(1.5,Math.round(n*0.12*2)/2), tiers=kg<4?1:kg<9?2:kg<16?3:kg<26?4:5, sum=Math.round(kg*price/100)*100;
+    document.getElementById('gv').textContent=n;
+    document.getElementById('kg').textContent=String(kg).replace('.',',')+' кг';
+    document.getElementById('tier').textContent=tiers;
+    document.getElementById('sum').textContent=fmt(sum)+' ₸';
+    document.getElementById('order').href=waLink('Здравствуйте! Хочу заказать торт.\nПовод: '+kind+'\nГостей: '+n+'\nВес: ~'+String(kg).replace('.',',')+' кг\nНачинка: '+fill+'\nРасчёт с сайта: '+fmt(sum)+' ₸');
+    document.getElementById('order').target='_blank';
+  }
+  g.oninput=calc; calc();
+})();
+</script>
+</body>
+</html>
