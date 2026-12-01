@@ -1,8 +1,8 @@
 /* toisite-kz: общий скрипт для демо-сайтов.
    Номер телефона меняется в одном месте — здесь. */
 window.SITE = {
-  phone: '77000000000',            // номер для WhatsApp, только цифры
-  phoneText: '+7 (700) 000-00-00', // как номер показывается на сайте
+  phone: '77474344135',            // номер для WhatsApp, только цифры
+  phoneText: '+7 747 434 41 35',  // как номер показывается на сайте
   studio: 'https://toisite-kz.github.io/',
   studioName: 'toisite-kz'
 };
@@ -56,11 +56,11 @@ window.SITE = {
     } else { els.forEach(function (el) { el.classList.add('in'); }); }
 
     // Плашка «демо-сайт» (только на демо-страницах: <body data-demo>)
-    if (document.body.hasAttribute('data-demo')) {
+    if (document.body.hasAttribute('data-demo') && !/[?&]rec/.test(location.search)) {
       var b = document.createElement('a');
       b.href = S.studio;
       b.className = 'demo-badge';
-      b.innerHTML = '<b>Демо-сайт</b> · компания вымышленная · сделано в ' + S.studioName;
+      b.innerHTML = '<b>Мысал · Пример</b> · сделано в ' + S.studioName;
       var st = document.createElement('style');
       st.textContent = '.demo-badge{position:fixed;left:12px;bottom:12px;z-index:9999;background:rgba(20,20,20,.86);color:#fff;font:12px/1.3 system-ui,sans-serif;padding:8px 12px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25);max-width:calc(100% - 24px)}.demo-badge b{color:#ffd27a}';
       document.head.appendChild(st);
